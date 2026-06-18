@@ -1,0 +1,762 @@
+CustomerID,Country,Recency,Frequency,Monetary,R_Score,F_Score,M_Score,RFM_Score,Segment
+10000,United Kingdom,42.4,2,1367.97,3,1,3,313,Promising
+10001,Netherlands,11.3,6,1345.1,4,3,3,433,Loyal Customers
+10002,Germany,5.5,21,3488.84,5,5,4,554,Champions
+10004,United Kingdom,8.4,3,659.0,5,2,2,522,Potential Loyalists
+10005,United Kingdom,38.4,7,203.52,3,3,1,331,Loyal Customers
+10006,United Kingdom,21.3,6,804.85,4,3,2,432,Loyal Customers
+10007,United Kingdom,88.4,3,636.79,2,2,2,222,About to Sleep
+10008,United Kingdom,214.4,2,240.71,1,1,1,111,Lost Customers
+10009,United Kingdom,2.5,23,5122.02,5,5,4,554,Champions
+10010,France,62.3,2,935.83,3,1,2,312,Promising
+10011,United Kingdom,19.6,20,5799.81,4,5,5,455,Champions
+10012,United Kingdom,85.5,9,3382.01,2,4,4,244,Can't Lose Them / At Risk
+10013,United Kingdom,96.2,2,812.78,2,1,2,212,About to Sleep
+10014,United Kingdom,99.5,2,374.26,2,1,1,211,About to Sleep
+10015,United Kingdom,211.7,1,-736.77,1,1,1,111,Lost Customers
+10016,United Kingdom,66.4,5,633.51,2,3,2,232,At Risk
+10017,United Kingdom,239.5,2,736.85,1,1,2,112,Lost Customers
+10018,United Kingdom,32.5,2,674.61,3,1,2,312,Promising
+10019,United Kingdom,13.7,7,2775.05,4,3,4,434,Loyal Customers
+10020,United Kingdom,182.5,3,1015.1,1,2,3,123,Lost Customers
+10021,United Kingdom,60.3,3,1033.99,3,2,3,323,Potential Loyalists
+10022,United Kingdom,36.6,13,3027.19,3,4,4,344,Loyal Customers
+10023,United Kingdom,114.6,4,2106.82,2,2,4,224,About to Sleep
+10024,United Kingdom,58.6,9,1823.37,3,4,3,343,Loyal Customers
+10025,United Kingdom,23.4,24,7799.78,4,5,5,455,Champions
+10026,Australia,192.5,6,1248.53,1,3,3,133,At Risk
+10027,United Kingdom,63.4,2,393.46,2,1,1,211,About to Sleep
+10028,Spain,124.2,5,642.04,2,3,2,232,At Risk
+10029,United Kingdom,36.3,3,823.14,3,2,2,322,Potential Loyalists
+10030,United Kingdom,27.5,3,399.73,4,2,1,421,Potential Loyalists
+10031,United Kingdom,47.2,7,2600.17,3,3,4,334,Loyal Customers
+10032,United Kingdom,178.3,1,44.69,1,1,1,111,Lost Customers
+10033,United Kingdom,7.5,5,1418.38,5,3,3,533,Loyal Customers
+10034,United Kingdom,14.3,76,23537.57,4,5,5,455,Champions
+10035,United Kingdom,223.4,1,468.03,1,1,1,111,Lost Customers
+10036,United Kingdom,9.4,6,1428.63,4,3,3,433,Loyal Customers
+10037,EIRE,13.2,10,2987.86,4,4,4,444,Champions
+10038,United Kingdom,173.4,2,696.95,1,1,2,112,Lost Customers
+10039,United Kingdom,4.3,60,16895.58,5,5,5,555,Champions
+10040,United Kingdom,28.3,10,4282.07,3,4,4,344,Loyal Customers
+10041,United Kingdom,24.6,8,1966.6,4,4,4,444,Champions
+10042,United Kingdom,2.6,7,1297.72,5,3,3,533,Loyal Customers
+10043,United Kingdom,6.4,10,4842.37,5,4,4,544,Champions
+10044,United Kingdom,113.3,3,799.4,2,2,2,222,About to Sleep
+10046,United Kingdom,227.6,1,865.62,1,1,2,112,Lost Customers
+10047,United Kingdom,90.5,4,1371.62,2,2,3,223,About to Sleep
+10048,United Kingdom,34.3,2,489.25,3,1,1,311,Promising
+10049,United Kingdom,21.4,8,2435.64,4,4,4,444,Champions
+10050,United Kingdom,71.6,2,309.55,2,1,1,211,About to Sleep
+10051,United Kingdom,20.2,29,7560.5,4,5,5,455,Champions
+10052,Germany,123.6,8,3719.39,2,4,4,244,Can't Lose Them / At Risk
+10053,United Kingdom,8.7,11,3836.37,4,4,4,444,Champions
+10054,United Kingdom,233.3,1,353.37,1,1,1,111,Lost Customers
+10055,United Kingdom,4.4,6,2555.23,5,3,4,534,Loyal Customers
+10056,United Kingdom,3.3,6,1311.08,5,3,3,533,Loyal Customers
+10057,Belgium,8.3,5,1409.63,5,3,3,533,Loyal Customers
+10058,United Kingdom,3.5,33,8706.52,5,5,5,555,Champions
+10059,United Kingdom,166.2,7,3153.02,1,3,4,134,At Risk
+10060,Germany,66.5,2,829.87,2,1,2,212,About to Sleep
+10061,Netherlands,26.2,4,745.37,4,2,2,422,Potential Loyalists
+10062,United Kingdom,92.5,2,640.22,2,1,2,212,About to Sleep
+10063,Germany,36.5,24,9016.61,3,5,5,355,Loyal Customers
+10064,United Kingdom,52.3,16,8380.86,3,5,5,355,Loyal Customers
+10065,United Kingdom,179.5,3,494.33,1,2,1,121,Lost Customers
+10066,United Kingdom,312.6,1,443.28,1,1,1,111,Lost Customers
+10067,EIRE,106.5,3,605.65,2,2,2,222,About to Sleep
+10069,United Kingdom,8.4,28,8717.97,5,5,5,555,Champions
+10070,United Kingdom,64.4,3,808.51,2,2,2,222,About to Sleep
+10071,EIRE,39.5,6,1226.09,3,3,3,333,Loyal Customers
+10072,United Kingdom,44.5,2,284.02,3,1,1,311,Promising
+10073,United Kingdom,110.5,14,6096.52,2,4,5,245,Can't Lose Them / At Risk
+10074,United Kingdom,275.5,1,46.91,1,1,1,111,Lost Customers
+10075,United Kingdom,19.3,3,586.66,4,2,2,422,Potential Loyalists
+10076,France,190.3,2,196.11,1,1,1,111,Lost Customers
+10077,France,74.3,5,621.64,2,3,2,232,At Risk
+10078,United Kingdom,162.4,2,1358.03,1,1,3,113,Lost Customers
+10079,United Kingdom,33.6,22,4241.37,3,5,4,354,Loyal Customers
+10080,United Kingdom,4.4,9,3529.6,5,4,4,544,Champions
+10081,Belgium,6.3,6,1594.77,5,3,3,533,Loyal Customers
+10082,United Kingdom,4.4,3,356.36,5,2,1,521,Potential Loyalists
+10084,United Kingdom,28.5,2,869.82,3,1,2,312,Promising
+10085,United Kingdom,287.6,1,857.68,1,1,2,112,Lost Customers
+10086,United Kingdom,2.4,64,19120.06,5,5,5,555,Champions
+10087,France,2.5,22,5384.75,5,5,5,555,Champions
+10088,United Kingdom,11.5,33,10896.86,4,5,5,455,Champions
+10089,United Kingdom,125.4,1,873.5,2,1,2,212,About to Sleep
+10090,United Kingdom,331.6,1,638.21,1,1,2,112,Lost Customers
+10091,EIRE,168.4,3,536.96,1,2,2,122,Lost Customers
+10092,United Kingdom,37.6,2,185.97,3,1,1,311,Promising
+10093,United Kingdom,9.6,15,2956.67,4,4,4,444,Champions
+10094,United Kingdom,30.2,15,3841.54,3,4,4,344,Loyal Customers
+10095,United Kingdom,8.4,72,25532.58,5,5,5,555,Champions
+10096,EIRE,15.6,18,4919.33,4,5,4,454,Champions
+10097,EIRE,65.2,10,2651.39,2,4,4,244,Can't Lose Them / At Risk
+10098,United Kingdom,272.4,2,143.31,1,1,1,111,Lost Customers
+10099,United Kingdom,15.2,9,3036.54,4,4,4,444,Champions
+10100,United Kingdom,7.4,12,3710.6,5,4,4,544,Champions
+10101,United Kingdom,3.7,16,4513.78,5,5,4,554,Champions
+10102,United Kingdom,65.3,3,301.72,2,2,1,221,About to Sleep
+10103,Germany,59.6,2,219.03,3,1,1,311,Promising
+10104,United Kingdom,34.6,22,4881.36,3,5,4,354,Loyal Customers
+10105,United Kingdom,37.3,25,7164.56,3,5,5,355,Loyal Customers
+10106,Germany,31.3,8,2070.36,3,4,4,344,Loyal Customers
+10107,United Kingdom,19.4,4,391.35,4,2,1,421,Potential Loyalists
+10108,Spain,49.6,11,3968.55,3,4,4,344,Loyal Customers
+10109,Australia,15.2,3,956.18,4,2,2,422,Potential Loyalists
+10110,Germany,6.4,77,21356.0,5,5,5,555,Champions
+10111,United Kingdom,47.5,7,1733.6,3,3,3,333,Loyal Customers
+10112,United Kingdom,44.5,3,816.37,3,2,2,322,Potential Loyalists
+10113,United Kingdom,45.4,4,935.61,3,2,2,322,Potential Loyalists
+10114,United Kingdom,38.2,5,713.59,3,3,2,332,Loyal Customers
+10115,United Kingdom,5.2,65,18427.95,5,5,5,555,Champions
+10116,United Kingdom,2.2,24,8232.82,5,5,5,555,Champions
+10117,EIRE,6.4,27,7993.44,5,5,5,555,Champions
+10118,United Kingdom,21.5,4,2748.51,4,2,4,424,Potential Loyalists
+10119,United Kingdom,121.3,2,670.2,2,1,2,212,About to Sleep
+10120,United Kingdom,4.3,21,8083.89,5,5,5,555,Champions
+10121,France,100.4,1,601.03,2,1,2,212,About to Sleep
+10123,United Kingdom,66.4,25,8037.8,2,5,5,255,Can't Lose Them / At Risk
+10124,United Kingdom,4.6,8,2188.3,5,4,4,544,Champions
+10125,United Kingdom,144.4,2,577.66,1,1,2,112,Lost Customers
+10126,France,142.5,1,19.6,1,1,1,111,Lost Customers
+10127,United Kingdom,6.3,23,10041.79,5,5,5,555,Champions
+10128,United Kingdom,331.6,1,19.29,1,1,1,111,Lost Customers
+10129,United Kingdom,6.7,4,652.8,5,2,2,522,Potential Loyalists
+10130,United Kingdom,12.2,56,13869.68,4,5,5,455,Champions
+10131,United Kingdom,30.3,5,1676.65,3,3,3,333,Loyal Customers
+10132,United Kingdom,3.4,66,15987.96,5,5,5,555,Champions
+10133,Netherlands,28.6,3,746.5,3,2,2,322,Potential Loyalists
+10134,United Kingdom,9.6,75,23697.73,4,5,5,455,Champions
+10135,United Kingdom,98.2,3,697.77,2,2,2,222,About to Sleep
+10136,Germany,2.6,3,685.26,5,2,2,522,Potential Loyalists
+10137,EIRE,33.3,9,2023.13,3,4,4,344,Loyal Customers
+10139,United Kingdom,26.2,7,5460.05,4,3,5,435,Loyal Customers
+10140,United Kingdom,9.3,2,665.72,4,1,2,412,New Customers
+10141,United Kingdom,256.5,2,571.88,1,1,2,112,Lost Customers
+10142,United Kingdom,18.6,11,3782.1,4,4,4,444,Champions
+10143,Australia,86.2,7,2823.71,2,3,4,234,At Risk
+10144,United Kingdom,18.6,8,1866.33,4,4,3,443,Champions
+10145,United Kingdom,28.3,8,2905.83,3,4,4,344,Loyal Customers
+10146,United Kingdom,22.4,3,593.87,4,2,2,422,Potential Loyalists
+10147,United Kingdom,3.3,27,11017.01,5,5,5,555,Champions
+10148,United Kingdom,31.2,6,927.15,3,3,2,332,Loyal Customers
+10149,Germany,4.3,19,4868.37,5,5,4,554,Champions
+10150,United Kingdom,28.3,11,8259.68,3,4,5,345,Loyal Customers
+10151,United Kingdom,113.3,2,204.55,2,1,1,211,About to Sleep
+10152,United Kingdom,42.6,4,1377.41,3,2,3,323,Potential Loyalists
+10153,United Kingdom,51.2,4,753.48,3,2,2,322,Potential Loyalists
+10154,France,38.3,5,2325.68,3,3,4,334,Loyal Customers
+10155,United Kingdom,6.6,11,2033.37,5,4,4,544,Champions
+10156,United Kingdom,39.5,7,5464.62,3,3,5,335,Loyal Customers
+10157,United Kingdom,4.5,3,552.85,5,2,2,522,Potential Loyalists
+10158,United Kingdom,250.4,3,659.03,1,2,2,122,Lost Customers
+10159,United Kingdom,4.5,66,23668.49,5,5,5,555,Champions
+10160,United Kingdom,35.5,6,2288.56,3,3,4,334,Loyal Customers
+10161,United Kingdom,7.3,53,12547.74,5,5,5,555,Champions
+10162,United Kingdom,75.6,4,1604.91,2,2,3,223,About to Sleep
+10163,Germany,11.5,8,4828.18,4,4,4,444,Champions
+10164,United Kingdom,69.4,5,1311.62,2,3,3,233,At Risk
+10165,United Kingdom,67.4,5,1834.92,2,3,3,233,At Risk
+10166,United Kingdom,37.4,9,3033.72,3,4,4,344,Loyal Customers
+10167,Netherlands,74.4,10,5983.12,2,4,5,245,Can't Lose Them / At Risk
+10168,United Kingdom,103.7,4,1251.42,2,2,3,223,About to Sleep
+10169,United Kingdom,9.3,7,1450.13,4,3,3,433,Loyal Customers
+10170,Spain,82.5,9,2289.0,2,4,4,244,Can't Lose Them / At Risk
+10171,United Kingdom,72.2,4,698.2,2,2,2,222,About to Sleep
+10172,United Kingdom,323.3,1,96.2,1,1,1,111,Lost Customers
+10173,United Kingdom,37.6,28,6511.63,3,5,5,355,Loyal Customers
+10174,France,70.3,9,4482.95,2,4,4,244,Can't Lose Them / At Risk
+10175,Germany,49.5,1,133.25,3,1,1,311,Promising
+10176,United Kingdom,15.4,10,2619.05,4,4,4,444,Champions
+10177,France,211.3,2,63.79,1,1,1,111,Lost Customers
+10178,United Kingdom,171.6,2,561.54,1,1,2,112,Lost Customers
+10180,United Kingdom,47.3,1,423.87,3,1,1,311,Promising
+10181,United Kingdom,83.6,1,8.16,2,1,1,211,About to Sleep
+10182,United Kingdom,3.3,85,26739.69,5,5,5,555,Champions
+10183,EIRE,4.6,9,2787.63,5,4,4,544,Champions
+10184,United Kingdom,118.6,7,930.16,2,3,2,232,At Risk
+10185,France,62.6,6,1580.86,3,3,3,333,Loyal Customers
+10186,United Kingdom,5.5,2,756.58,5,1,2,512,New Customers
+10187,United Kingdom,45.5,3,886.39,3,2,2,322,Potential Loyalists
+10188,United Kingdom,15.3,7,1883.45,4,3,3,433,Loyal Customers
+10189,United Kingdom,296.4,2,783.15,1,1,2,112,Lost Customers
+10190,United Kingdom,148.3,4,1579.06,1,2,3,123,Lost Customers
+10191,Germany,264.4,4,779.59,1,2,2,122,Lost Customers
+10192,United Kingdom,7.6,19,5082.76,5,5,4,554,Champions
+10193,United Kingdom,145.6,4,1310.43,1,2,3,123,Lost Customers
+10195,United Kingdom,6.6,3,641.33,5,2,2,522,Potential Loyalists
+10196,EIRE,3.6,3,445.37,5,2,1,521,Potential Loyalists
+10197,United Kingdom,38.6,3,1074.51,3,2,3,323,Potential Loyalists
+10198,United Kingdom,13.5,27,6038.29,4,5,5,455,Champions
+10199,Germany,81.5,5,866.3,2,3,2,232,At Risk
+10200,United Kingdom,51.2,2,929.77,3,1,2,312,Promising
+10201,United Kingdom,24.5,10,3039.14,4,4,4,444,Champions
+10202,United Kingdom,27.6,8,1651.22,4,4,3,443,Champions
+10203,United Kingdom,23.2,6,2730.56,4,3,4,434,Loyal Customers
+10205,United Kingdom,228.5,7,2159.71,1,3,4,134,At Risk
+10206,United Kingdom,27.3,8,3091.85,4,4,4,444,Champions
+10208,EIRE,99.3,1,35.24,2,1,1,211,About to Sleep
+10209,EIRE,5.4,66,16389.61,5,5,5,555,Champions
+10210,United Kingdom,138.6,2,579.32,1,1,2,112,Lost Customers
+10211,United Kingdom,30.6,18,5891.79,3,5,5,355,Loyal Customers
+10212,United Kingdom,68.6,1,303.98,2,1,1,211,About to Sleep
+10213,United Kingdom,68.5,3,785.85,2,2,2,222,About to Sleep
+10214,United Kingdom,56.6,8,1750.37,3,4,3,343,Loyal Customers
+10215,United Kingdom,78.4,7,2720.35,2,3,4,234,At Risk
+10216,United Kingdom,82.6,4,3362.59,2,2,4,224,About to Sleep
+10217,EIRE,187.4,2,496.03,1,1,1,111,Lost Customers
+10218,United Kingdom,5.6,66,23525.65,5,5,5,555,Champions
+10219,United Kingdom,216.4,2,446.76,1,1,1,111,Lost Customers
+10220,United Kingdom,21.5,5,1041.47,4,3,3,433,Loyal Customers
+10221,United Kingdom,15.6,77,24788.51,4,5,5,455,Champions
+10222,United Kingdom,7.4,7,2444.4,5,3,4,534,Loyal Customers
+10223,United Kingdom,88.6,5,1731.43,2,3,3,233,At Risk
+10224,France,26.5,9,3277.58,4,4,4,444,Champions
+10225,United Kingdom,7.5,6,3202.48,5,3,4,534,Loyal Customers
+10226,United Kingdom,101.6,3,935.55,2,2,2,222,About to Sleep
+10228,United Kingdom,39.6,6,1277.82,3,3,3,333,Loyal Customers
+10229,Spain,4.5,9,1702.01,5,4,3,543,Champions
+10230,United Kingdom,98.3,8,2116.78,2,4,4,244,Can't Lose Them / At Risk
+10231,Germany,28.3,7,2446.6,3,3,4,334,Loyal Customers
+10232,United Kingdom,11.5,4,2172.94,4,2,4,424,Potential Loyalists
+10233,United Kingdom,7.4,5,1932.81,5,3,3,533,Loyal Customers
+10234,United Kingdom,57.6,4,1319.59,3,2,3,323,Potential Loyalists
+10235,United Kingdom,162.5,1,1174.52,1,1,3,113,Lost Customers
+10236,United Kingdom,337.6,1,549.49,1,1,2,112,Lost Customers
+10237,United Kingdom,12.5,3,619.08,4,2,2,422,Potential Loyalists
+10239,United Kingdom,215.5,2,-64.02,1,1,1,111,Lost Customers
+10240,United Kingdom,32.4,4,1324.12,3,2,3,323,Potential Loyalists
+10241,United Kingdom,2.3,24,5003.57,5,5,4,554,Champions
+10242,United Kingdom,36.3,26,5843.51,3,5,5,355,Loyal Customers
+10243,United Kingdom,18.6,2,269.96,4,1,1,411,New Customers
+10244,United Kingdom,4.6,9,1395.56,5,4,3,543,Champions
+10245,United Kingdom,89.4,2,515.84,2,1,2,212,About to Sleep
+10246,United Kingdom,31.4,21,5281.72,3,5,5,355,Loyal Customers
+10247,United Kingdom,27.4,14,3642.22,4,4,4,444,Champions
+10248,United Kingdom,26.7,19,6163.43,4,5,5,455,Champions
+10249,Germany,3.5,3,1131.49,5,2,3,523,Potential Loyalists
+10250,United Kingdom,20.3,21,5089.96,4,5,4,454,Champions
+10251,United Kingdom,86.5,5,989.54,2,3,3,233,At Risk
+10252,United Kingdom,17.3,8,1377.83,4,4,3,443,Champions
+10253,United Kingdom,5.6,7,2367.35,5,3,4,534,Loyal Customers
+10254,United Kingdom,4.5,16,3243.83,5,5,4,554,Champions
+10255,United Kingdom,158.3,2,69.35,1,1,1,111,Lost Customers
+10256,United Kingdom,27.5,9,2798.39,4,4,4,444,Champions
+10257,United Kingdom,347.2,1,91.79,1,1,1,111,Lost Customers
+10258,United Kingdom,6.5,14,3418.11,5,4,4,544,Champions
+10259,United Kingdom,117.3,3,83.36,2,2,1,221,About to Sleep
+10260,United Kingdom,189.4,1,378.37,1,1,1,111,Lost Customers
+10261,United Kingdom,92.6,8,3530.78,2,4,4,244,Can't Lose Them / At Risk
+10262,Germany,2.5,7,2052.88,5,3,4,534,Loyal Customers
+10263,United Kingdom,105.4,5,1317.5,2,3,3,233,At Risk
+10264,United Kingdom,102.6,7,2290.29,2,3,4,234,At Risk
+10266,Germany,28.6,1,142.17,3,1,1,311,Promising
+10268,EIRE,23.6,3,844.85,4,2,2,422,Potential Loyalists
+10269,United Kingdom,22.4,10,3419.44,4,4,4,444,Champions
+10270,United Kingdom,300.3,1,200.29,1,1,1,111,Lost Customers
+10271,United Kingdom,1.6,19,5467.01,5,5,5,555,Champions
+10272,Spain,240.6,2,620.74,1,1,2,112,Lost Customers
+10273,United Kingdom,2.4,20,7220.0,5,5,5,555,Champions
+10274,United Kingdom,9.4,9,2368.21,4,4,4,444,Champions
+10275,United Kingdom,32.5,3,405.39,3,2,1,321,Potential Loyalists
+10276,United Kingdom,44.3,5,1334.74,3,3,3,333,Loyal Customers
+10277,United Kingdom,24.4,1,67.0,4,1,1,411,New Customers
+10278,United Kingdom,168.5,4,361.23,1,2,1,121,Lost Customers
+10279,United Kingdom,4.4,18,7018.76,5,5,5,555,Champions
+10280,United Kingdom,61.3,6,2761.52,3,3,4,334,Loyal Customers
+10281,United Kingdom,201.2,1,225.6,1,1,1,111,Lost Customers
+10282,United Kingdom,172.3,1,75.02,1,1,1,111,Lost Customers
+10283,United Kingdom,72.3,5,1744.2,2,3,3,233,At Risk
+10284,United Kingdom,97.5,3,1291.6,2,2,3,223,About to Sleep
+10285,United Kingdom,64.5,4,1056.38,2,2,3,223,About to Sleep
+10286,United Kingdom,29.2,10,1592.52,3,4,3,343,Loyal Customers
+10287,United Kingdom,24.3,4,951.48,4,2,2,422,Potential Loyalists
+10288,United Kingdom,15.6,3,554.5,4,2,2,422,Potential Loyalists
+10289,United Kingdom,8.4,22,6109.68,5,5,5,555,Champions
+10290,Germany,178.5,1,147.15,1,1,1,111,Lost Customers
+10291,United Kingdom,10.3,1,102.32,4,1,1,411,New Customers
+10292,United Kingdom,235.3,5,591.0,1,3,2,132,At Risk
+10293,United Kingdom,6.5,25,8708.86,5,5,5,555,Champions
+10294,United Kingdom,1.5,27,9098.61,5,5,5,555,Champions
+10295,France,2.3,22,4061.18,5,5,4,554,Champions
+10296,France,18.3,4,877.23,4,2,2,422,Potential Loyalists
+10297,United Kingdom,4.5,33,7202.34,5,5,5,555,Champions
+10298,United Kingdom,7.5,22,7429.25,5,5,5,555,Champions
+10299,United Kingdom,99.3,4,417.83,2,2,1,221,About to Sleep
+10300,Spain,19.3,24,11030.45,4,5,5,455,Champions
+10301,Germany,28.2,13,8068.75,3,4,5,345,Loyal Customers
+10302,United Kingdom,30.5,5,1130.03,3,3,3,333,Loyal Customers
+10303,EIRE,114.5,7,1180.71,2,3,3,233,At Risk
+10304,United Kingdom,8.7,29,7470.44,4,5,5,455,Champions
+10305,United Kingdom,2.5,26,5394.95,5,5,5,555,Champions
+10306,United Kingdom,8.6,69,19428.92,5,5,5,555,Champions
+10307,Germany,57.6,3,531.47,3,2,2,322,Potential Loyalists
+10308,United Kingdom,8.4,2,754.17,5,1,2,512,New Customers
+10309,United Kingdom,3.5,9,2456.46,5,4,4,544,Champions
+10311,United Kingdom,33.6,1,41.74,3,1,1,311,Promising
+10312,United Kingdom,39.4,9,3116.11,3,4,4,344,Loyal Customers
+10313,United Kingdom,1.4,19,5580.43,5,5,5,555,Champions
+10315,Netherlands,6.3,88,25354.63,5,5,5,555,Champions
+10316,United Kingdom,29.5,6,1419.56,3,3,3,333,Loyal Customers
+10317,Germany,361.6,1,281.56,1,1,1,111,Lost Customers
+10318,United Kingdom,74.3,7,1831.67,2,3,3,233,At Risk
+10319,United Kingdom,13.4,27,6409.29,4,5,5,455,Champions
+10320,United Kingdom,23.3,22,5565.18,4,5,5,455,Champions
+10321,United Kingdom,15.4,2,211.83,4,1,1,411,New Customers
+10322,United Kingdom,264.3,2,277.48,1,1,1,111,Lost Customers
+10323,United Kingdom,82.7,15,3240.18,2,4,4,244,Can't Lose Them / At Risk
+10324,United Kingdom,106.6,6,2297.96,2,3,4,234,At Risk
+10325,France,86.6,2,542.98,2,1,2,212,About to Sleep
+10326,United Kingdom,17.3,3,797.45,4,2,2,422,Potential Loyalists
+10328,United Kingdom,15.6,4,966.56,4,2,2,422,Potential Loyalists
+10329,United Kingdom,234.5,3,1959.44,1,2,4,124,Lost Customers
+10330,United Kingdom,47.3,10,2635.42,3,4,4,344,Loyal Customers
+10331,United Kingdom,77.3,8,1405.64,2,4,3,243,Can't Lose Them / At Risk
+10332,United Kingdom,148.5,3,227.57,1,2,1,121,Lost Customers
+10333,United Kingdom,255.4,2,416.95,1,1,1,111,Lost Customers
+10334,United Kingdom,162.4,1,293.36,1,1,1,111,Lost Customers
+10335,United Kingdom,4.4,22,6024.4,5,5,5,555,Champions
+10336,United Kingdom,360.3,1,5.89,1,1,1,111,Lost Customers
+10337,United Kingdom,133.3,1,211.79,2,1,1,211,About to Sleep
+10338,Spain,215.5,2,2119.55,1,1,4,114,Lost Customers
+10339,United Kingdom,160.3,2,714.59,1,1,2,112,Lost Customers
+10340,United Kingdom,94.2,7,2314.65,2,3,4,234,At Risk
+10341,Belgium,1.4,24,5451.63,5,5,5,555,Champions
+10342,United Kingdom,2.6,18,4026.51,5,5,4,554,Champions
+10343,United Kingdom,24.6,11,1997.55,4,4,4,444,Champions
+10344,United Kingdom,91.6,3,677.32,2,2,2,222,About to Sleep
+10345,France,122.3,3,1694.86,2,2,3,223,About to Sleep
+10346,United Kingdom,34.4,23,5700.81,3,5,5,355,Loyal Customers
+10347,United Kingdom,1.6,29,17164.01,5,5,5,555,Champions
+10348,United Kingdom,27.7,7,875.12,4,3,2,432,Loyal Customers
+10349,United Kingdom,152.3,3,971.39,1,2,3,123,Lost Customers
+10350,EIRE,67.3,9,2519.19,2,4,4,244,Can't Lose Them / At Risk
+10351,United Kingdom,49.3,6,2944.95,3,3,4,334,Loyal Customers
+10352,Germany,230.3,1,613.16,1,1,2,112,Lost Customers
+10353,United Kingdom,286.2,1,302.9,1,1,1,111,Lost Customers
+10354,France,320.4,1,65.88,1,1,1,111,Lost Customers
+10355,United Kingdom,37.2,2,221.59,3,1,1,311,Promising
+10356,France,49.3,3,527.75,3,2,2,322,Potential Loyalists
+10357,Spain,8.5,4,1897.88,5,2,3,523,Potential Loyalists
+10358,United Kingdom,46.3,2,471.3,3,1,1,311,Promising
+10359,United Kingdom,39.4,22,9153.39,3,5,5,355,Loyal Customers
+10360,United Kingdom,10.4,7,1775.12,4,3,3,433,Loyal Customers
+10361,United Kingdom,43.6,2,977.88,3,1,3,313,Promising
+10362,United Kingdom,62.2,4,1894.69,3,2,3,323,Potential Loyalists
+10363,United Kingdom,22.4,9,5774.3,4,4,5,445,Champions
+10364,France,39.2,3,1021.2,3,2,3,323,Potential Loyalists
+10365,United Kingdom,240.6,2,985.82,1,1,3,113,Lost Customers
+10366,United Kingdom,6.4,2,433.8,5,1,1,511,New Customers
+10367,United Kingdom,15.5,6,2078.34,4,3,4,434,Loyal Customers
+10368,United Kingdom,66.3,9,4170.6,2,4,4,244,Can't Lose Them / At Risk
+10369,United Kingdom,354.4,1,211.86,1,1,1,111,Lost Customers
+10370,Belgium,77.3,1,259.87,2,1,1,211,About to Sleep
+10372,United Kingdom,4.3,68,22615.5,5,5,5,555,Champions
+10373,United Kingdom,177.6,2,1422.17,1,1,3,113,Lost Customers
+10374,United Kingdom,330.5,1,54.38,1,1,1,111,Lost Customers
+10375,United Kingdom,21.4,7,4299.88,4,3,4,434,Loyal Customers
+10376,United Kingdom,11.6,22,9708.4,4,5,5,455,Champions
+10377,United Kingdom,59.4,3,397.89,3,2,1,321,Potential Loyalists
+10378,United Kingdom,18.4,23,7172.36,4,5,5,455,Champions
+10379,United Kingdom,2.5,8,1533.81,5,4,3,543,Champions
+10380,United Kingdom,18.6,3,1012.26,4,2,3,423,Potential Loyalists
+10381,United Kingdom,16.6,26,10460.95,4,5,5,455,Champions
+10382,United Kingdom,72.5,4,1359.51,2,2,3,223,About to Sleep
+10383,United Kingdom,75.6,5,2352.67,2,3,4,234,At Risk
+10384,United Kingdom,264.4,2,1076.99,1,1,3,113,Lost Customers
+10385,EIRE,32.5,2,244.36,3,1,1,311,Promising
+10387,United Kingdom,68.5,5,2004.32,2,3,4,234,At Risk
+10388,United Kingdom,233.3,2,494.13,1,1,1,111,Lost Customers
+10389,United Kingdom,72.7,3,328.77,2,2,1,221,About to Sleep
+10390,United Kingdom,182.4,4,2278.99,1,2,4,124,Lost Customers
+10391,United Kingdom,7.3,7,2197.04,5,3,4,534,Loyal Customers
+10392,United Kingdom,2.3,68,15871.85,5,5,5,555,Champions
+10393,EIRE,22.5,18,7547.18,4,5,5,455,Champions
+10394,United Kingdom,2.5,60,19419.44,5,5,5,555,Champions
+10395,United Kingdom,18.5,24,6149.45,4,5,5,455,Champions
+10396,United Kingdom,15.3,23,9023.17,4,5,5,455,Champions
+10397,United Kingdom,24.4,3,684.89,4,2,2,422,Potential Loyalists
+10398,United Kingdom,8.6,7,3709.05,5,3,4,534,Loyal Customers
+10399,United Kingdom,18.3,6,1064.98,4,3,3,433,Loyal Customers
+10400,United Kingdom,73.3,4,542.89,2,2,2,222,About to Sleep
+10401,United Kingdom,25.4,9,2075.0,4,4,4,444,Champions
+10403,United Kingdom,199.3,3,853.52,1,2,2,122,Lost Customers
+10404,United Kingdom,2.2,2,619.19,5,1,2,512,New Customers
+10405,United Kingdom,8.6,75,25110.68,5,5,5,555,Champions
+10406,United Kingdom,209.3,2,551.48,1,1,2,112,Lost Customers
+10407,United Kingdom,93.5,4,1264.25,2,2,3,223,About to Sleep
+10408,Netherlands,193.6,1,8.5,1,1,1,111,Lost Customers
+10409,United Kingdom,2.6,6,932.31,5,3,2,532,Loyal Customers
+10410,United Kingdom,268.4,0,-209.67,1,1,1,111,Lost Customers
+10411,France,94.3,5,1567.7,2,3,3,233,At Risk
+10412,France,24.6,1,72.48,4,1,1,411,New Customers
+10413,United Kingdom,316.6,1,409.71,1,1,1,111,Lost Customers
+10414,United Kingdom,38.3,1,1851.2,3,1,3,313,Promising
+10415,United Kingdom,23.6,4,678.56,4,2,2,422,Potential Loyalists
+10416,United Kingdom,204.6,2,250.69,1,1,1,111,Lost Customers
+10417,United Kingdom,135.4,4,1377.96,1,2,3,123,Lost Customers
+10418,United Kingdom,64.5,6,1656.02,2,3,3,233,At Risk
+10419,Spain,13.4,8,2689.71,4,4,4,444,Champions
+10420,United Kingdom,219.5,2,614.25,1,1,2,112,Lost Customers
+10421,Spain,91.4,7,1583.46,2,3,3,233,At Risk
+10422,United Kingdom,2.4,4,781.33,5,2,2,522,Potential Loyalists
+10423,United Kingdom,3.6,7,1434.83,5,3,3,533,Loyal Customers
+10424,Belgium,326.6,1,157.26,1,1,1,111,Lost Customers
+10425,United Kingdom,46.6,5,1120.62,3,3,3,333,Loyal Customers
+10426,United Kingdom,26.3,3,533.31,4,2,2,422,Potential Loyalists
+10427,United Kingdom,14.4,5,797.0,4,3,2,432,Loyal Customers
+10428,United Kingdom,15.3,3,518.3,4,2,2,422,Potential Loyalists
+10429,United Kingdom,33.3,22,7377.4,3,5,5,355,Loyal Customers
+10430,United Kingdom,146.4,1,30.67,1,1,1,111,Lost Customers
+10431,United Kingdom,7.6,9,2607.66,5,4,4,544,Champions
+10432,Netherlands,8.2,32,6420.81,5,5,5,555,Champions
+10433,Germany,318.6,1,100.54,1,1,1,111,Lost Customers
+10434,United Kingdom,188.5,2,374.23,1,1,1,111,Lost Customers
+10435,United Kingdom,326.3,1,710.62,1,1,2,112,Lost Customers
+10436,United Kingdom,4.3,70,20013.28,5,5,5,555,Champions
+10437,United Kingdom,27.5,21,4293.65,4,5,4,454,Champions
+10438,United Kingdom,15.5,71,28789.61,4,5,5,455,Champions
+10439,United Kingdom,40.6,2,1175.68,3,1,3,313,Promising
+10440,France,67.4,4,998.46,2,2,3,223,About to Sleep
+10442,United Kingdom,231.4,1,86.45,1,1,1,111,Lost Customers
+10443,United Kingdom,5.3,4,764.64,5,2,2,522,Potential Loyalists
+10444,Netherlands,2.4,23,6307.02,5,5,5,555,Champions
+10445,United Kingdom,21.6,3,1137.62,4,2,3,423,Potential Loyalists
+10446,United Kingdom,106.5,2,-5.53,2,1,1,211,About to Sleep
+10447,United Kingdom,20.4,6,7068.28,4,3,5,435,Loyal Customers
+10448,United Kingdom,138.2,16,3091.66,1,5,4,154,Can't Lose Them / At Risk
+10449,United Kingdom,69.5,5,913.08,2,3,2,232,At Risk
+10450,United Kingdom,2.3,30,7436.48,5,5,5,555,Champions
+10451,Germany,7.4,8,1489.3,5,4,3,543,Champions
+10452,Australia,42.2,10,2489.26,3,4,4,344,Loyal Customers
+10453,United Kingdom,39.6,11,2105.93,3,4,4,344,Loyal Customers
+10454,United Kingdom,7.4,10,1866.7,5,4,3,543,Champions
+10455,United Kingdom,3.4,33,10932.02,5,5,5,555,Champions
+10456,United Kingdom,38.6,2,521.38,3,1,2,312,Promising
+10457,United Kingdom,144.2,4,987.16,1,2,3,123,Lost Customers
+10458,Australia,41.3,12,2924.24,3,4,4,344,Loyal Customers
+10459,United Kingdom,119.2,4,1116.92,2,2,3,223,About to Sleep
+10460,United Kingdom,2.4,75,20386.75,5,5,5,555,Champions
+10461,United Kingdom,57.4,8,2795.1,3,4,4,344,Loyal Customers
+10462,United Kingdom,70.5,4,1731.77,2,2,3,223,About to Sleep
+10463,France,172.3,1,140.14,1,1,1,111,Lost Customers
+10464,United Kingdom,102.5,2,76.35,2,1,1,211,About to Sleep
+10465,United Kingdom,189.4,3,530.34,1,2,2,122,Lost Customers
+10466,United Kingdom,25.3,23,6197.71,4,5,5,455,Champions
+10467,Spain,60.3,3,781.35,3,2,2,322,Potential Loyalists
+10468,United Kingdom,33.6,5,492.38,3,3,1,331,Loyal Customers
+10469,United Kingdom,2.4,24,5959.49,5,5,5,555,Champions
+10470,United Kingdom,25.6,6,996.53,4,3,3,433,Loyal Customers
+10472,United Kingdom,147.5,3,843.79,1,2,2,122,Lost Customers
+10473,United Kingdom,56.3,4,1480.53,3,2,3,323,Potential Loyalists
+10474,United Kingdom,26.5,25,5738.35,4,5,5,455,Champions
+10475,United Kingdom,24.3,8,1362.83,4,4,3,443,Champions
+10476,United Kingdom,261.5,1,228.68,1,1,1,111,Lost Customers
+10477,United Kingdom,102.3,7,2422.89,2,3,4,234,At Risk
+10478,United Kingdom,57.3,5,3078.19,3,3,4,334,Loyal Customers
+10479,United Kingdom,30.4,6,1001.86,3,3,3,333,Loyal Customers
+10480,United Kingdom,139.4,2,2888.97,1,1,4,114,Lost Customers
+10482,United Kingdom,7.5,3,695.08,5,2,2,522,Potential Loyalists
+10483,United Kingdom,21.4,1,118.27,4,1,1,411,New Customers
+10484,EIRE,205.6,2,131.98,1,1,1,111,Lost Customers
+10485,United Kingdom,25.3,21,5218.63,4,5,5,455,Champions
+10486,United Kingdom,52.6,7,2565.79,3,3,4,334,Loyal Customers
+10487,United Kingdom,28.5,3,1007.71,3,2,3,323,Potential Loyalists
+10488,United Kingdom,115.7,10,2427.77,2,4,4,244,Can't Lose Them / At Risk
+10489,United Kingdom,13.6,13,2405.99,4,4,4,444,Champions
+10490,United Kingdom,42.6,3,785.71,3,2,2,322,Potential Loyalists
+10491,United Kingdom,27.7,19,10414.33,4,5,5,455,Champions
+10492,Spain,49.3,4,1862.67,3,2,3,323,Potential Loyalists
+10493,EIRE,85.5,7,2307.85,2,3,4,234,At Risk
+10494,United Kingdom,112.5,2,191.09,2,1,1,211,About to Sleep
+10495,United Kingdom,1.4,66,24572.58,5,5,5,555,Champions
+10496,United Kingdom,18.4,3,1154.08,4,2,3,423,Potential Loyalists
+10497,United Kingdom,32.5,16,7873.95,3,5,5,355,Loyal Customers
+10498,United Kingdom,99.2,3,376.59,2,2,1,221,About to Sleep
+10499,United Kingdom,5.6,69,37850.65,5,5,5,555,Champions
+10500,Spain,136.5,4,1401.1,1,2,3,123,Lost Customers
+10501,United Kingdom,49.6,7,1374.8,3,3,3,333,Loyal Customers
+10503,United Kingdom,8.3,9,2896.01,5,4,4,544,Champions
+10504,United Kingdom,43.5,10,2238.55,3,4,4,344,Loyal Customers
+10505,Netherlands,2.3,6,1366.73,5,3,3,533,Loyal Customers
+10506,United Kingdom,8.3,74,29630.52,5,5,5,555,Champions
+10507,United Kingdom,65.6,7,2401.33,2,3,4,234,At Risk
+10508,United Kingdom,18.5,19,5595.91,4,5,5,455,Champions
+10509,United Kingdom,13.3,11,2498.96,4,4,4,444,Champions
+10510,United Kingdom,2.3,58,16483.79,5,5,5,555,Champions
+10511,United Kingdom,168.3,2,144.49,1,1,1,111,Lost Customers
+10512,United Kingdom,81.6,2,1195.64,2,1,3,213,About to Sleep
+10513,United Kingdom,1.6,21,9352.61,5,5,5,555,Champions
+10514,United Kingdom,197.6,1,191.34,1,1,1,111,Lost Customers
+10516,Belgium,116.7,3,801.98,2,2,2,222,About to Sleep
+10517,United Kingdom,365.4,1,116.48,1,1,1,111,Lost Customers
+10518,Germany,35.4,8,1128.11,3,4,3,343,Loyal Customers
+10519,United Kingdom,202.5,2,502.37,1,1,1,111,Lost Customers
+10520,United Kingdom,25.3,2,189.91,4,1,1,411,New Customers
+10521,United Kingdom,26.4,5,787.38,4,3,2,432,Loyal Customers
+10522,United Kingdom,2.6,73,20770.9,5,5,5,555,Champions
+10523,United Kingdom,29.5,5,1288.83,3,3,3,333,Loyal Customers
+10524,United Kingdom,82.3,10,2162.23,2,4,4,244,Can't Lose Them / At Risk
+10525,United Kingdom,155.6,1,403.49,1,1,1,111,Lost Customers
+10526,United Kingdom,69.4,2,73.85,2,1,1,211,About to Sleep
+10527,United Kingdom,34.6,8,5663.09,3,4,5,345,Loyal Customers
+10528,United Kingdom,5.3,3,564.44,5,2,2,522,Potential Loyalists
+10529,Australia,20.5,8,3438.75,4,4,4,444,Champions
+10530,United Kingdom,104.7,4,734.55,2,2,2,222,About to Sleep
+10531,United Kingdom,121.5,1,206.47,2,1,1,211,About to Sleep
+10532,United Kingdom,19.4,7,1351.57,4,3,3,433,Loyal Customers
+10533,United Kingdom,309.4,1,175.35,1,1,1,111,Lost Customers
+10534,United Kingdom,53.3,16,6719.56,3,5,5,355,Loyal Customers
+10535,United Kingdom,86.6,3,619.63,2,2,2,222,About to Sleep
+10536,United Kingdom,60.3,21,7989.4,3,5,5,355,Loyal Customers
+10537,United Kingdom,229.3,2,1012.55,1,1,3,113,Lost Customers
+10538,United Kingdom,99.5,4,393.06,2,2,1,221,About to Sleep
+10539,France,4.3,2,393.28,5,1,1,511,New Customers
+10540,Spain,3.5,82,21272.56,5,5,5,555,Champions
+10541,United Kingdom,51.5,25,8377.97,3,5,5,355,Loyal Customers
+10542,United Kingdom,1.5,68,25113.47,5,5,5,555,Champions
+10543,United Kingdom,345.5,1,322.15,1,1,1,111,Lost Customers
+10544,United Kingdom,78.5,4,1025.08,2,2,3,223,About to Sleep
+10545,Germany,66.6,9,3005.19,2,4,4,244,Can't Lose Them / At Risk
+10546,United Kingdom,47.3,5,1083.79,3,3,3,333,Loyal Customers
+10547,United Kingdom,217.3,3,624.81,1,2,2,122,Lost Customers
+10548,Belgium,94.4,2,801.63,2,1,2,212,About to Sleep
+10549,United Kingdom,280.4,1,628.1,1,1,2,112,Lost Customers
+10550,United Kingdom,94.7,7,1659.25,2,3,3,233,At Risk
+10551,United Kingdom,4.3,6,672.94,5,3,2,532,Loyal Customers
+10552,France,2.4,13,3959.04,5,4,4,544,Champions
+10553,United Kingdom,6.5,32,14316.21,5,5,5,555,Champions
+10554,United Kingdom,9.6,64,20522.13,4,5,5,455,Champions
+10555,United Kingdom,24.5,7,1915.53,4,3,3,433,Loyal Customers
+10556,United Kingdom,87.6,5,2663.24,2,3,4,234,At Risk
+10557,United Kingdom,258.6,1,261.77,1,1,1,111,Lost Customers
+10558,United Kingdom,1.6,62,24629.46,5,5,5,555,Champions
+10559,United Kingdom,206.3,3,1430.04,1,2,3,123,Lost Customers
+10560,Germany,137.6,9,6938.43,1,4,5,145,Can't Lose Them / At Risk
+10561,United Kingdom,73.4,2,792.08,2,1,2,212,About to Sleep
+10562,United Kingdom,27.5,6,1749.61,4,3,3,433,Loyal Customers
+10563,United Kingdom,37.3,7,2806.2,3,3,4,334,Loyal Customers
+10564,United Kingdom,127.4,3,616.85,2,2,2,222,About to Sleep
+10565,United Kingdom,82.6,2,281.41,2,1,1,211,About to Sleep
+10566,France,35.2,2,348.66,3,1,1,311,Promising
+10567,United Kingdom,24.4,2,952.02,4,1,2,412,New Customers
+10568,France,300.2,1,500.32,1,1,1,111,Lost Customers
+10569,France,103.6,4,1153.47,2,2,3,223,About to Sleep
+10570,United Kingdom,27.5,6,922.58,4,3,2,432,Loyal Customers
+10572,United Kingdom,29.4,4,923.23,3,2,2,322,Potential Loyalists
+10573,United Kingdom,11.2,2,479.61,4,1,1,411,New Customers
+10574,United Kingdom,129.5,1,329.41,2,1,1,211,About to Sleep
+10575,United Kingdom,6.6,7,1594.42,5,3,3,533,Loyal Customers
+10576,United Kingdom,300.3,1,324.12,1,1,1,111,Lost Customers
+10577,United Kingdom,6.4,5,962.78,5,3,2,532,Loyal Customers
+10578,Germany,181.2,1,19.83,1,1,1,111,Lost Customers
+10579,Australia,28.4,4,6179.39,3,2,5,325,Potential Loyalists
+10580,United Kingdom,15.6,2,734.11,4,1,2,412,New Customers
+10581,United Kingdom,104.7,1,-64.35,2,1,1,211,About to Sleep
+10583,United Kingdom,6.6,26,7769.24,5,5,5,555,Champions
+10584,Spain,20.4,17,5254.3,4,5,5,455,Champions
+10585,Germany,263.3,4,753.19,1,2,2,122,Lost Customers
+10586,Germany,32.3,27,7690.48,3,5,5,355,Loyal Customers
+10587,EIRE,32.3,6,648.62,3,3,2,332,Loyal Customers
+10589,United Kingdom,144.6,4,949.96,1,2,2,122,Lost Customers
+10590,United Kingdom,4.5,32,8602.9,5,5,5,555,Champions
+10591,United Kingdom,8.6,4,698.37,5,2,2,522,Potential Loyalists
+10592,United Kingdom,3.5,6,1293.0,5,3,3,533,Loyal Customers
+10593,United Kingdom,71.4,3,320.61,2,2,1,221,About to Sleep
+10594,United Kingdom,274.2,2,702.09,1,1,2,112,Lost Customers
+10595,United Kingdom,140.6,2,56.87,1,1,1,111,Lost Customers
+10596,Germany,16.6,8,4889.39,4,4,4,444,Champions
+10597,United Kingdom,50.6,3,1084.66,3,2,3,323,Potential Loyalists
+10598,United Kingdom,53.5,12,2571.47,3,4,4,344,Loyal Customers
+10599,United Kingdom,134.5,4,1615.51,1,2,3,123,Lost Customers
+10600,United Kingdom,12.7,5,506.36,4,3,1,431,Loyal Customers
+10602,United Kingdom,159.6,2,259.11,1,1,1,111,Lost Customers
+10604,Netherlands,115.5,2,213.96,2,1,1,211,About to Sleep
+10605,United Kingdom,53.5,5,971.46,3,3,3,333,Loyal Customers
+10606,United Kingdom,225.6,2,341.12,1,1,1,111,Lost Customers
+10607,United Kingdom,1.5,4,2196.29,5,2,4,524,Potential Loyalists
+10608,United Kingdom,2.3,26,7109.25,5,5,5,555,Champions
+10609,United Kingdom,6.4,11,6190.82,5,4,5,545,Champions
+10610,United Kingdom,3.3,76,23765.42,5,5,5,555,Champions
+10611,United Kingdom,94.5,1,19.25,2,1,1,211,About to Sleep
+10612,United Kingdom,363.5,1,33.84,1,1,1,111,Lost Customers
+10613,United Kingdom,5.3,76,22410.48,5,5,5,555,Champions
+10614,United Kingdom,65.2,8,2499.34,2,4,4,244,Can't Lose Them / At Risk
+10615,United Kingdom,59.4,11,5338.32,3,4,5,345,Loyal Customers
+10616,United Kingdom,58.6,5,491.16,3,3,1,331,Loyal Customers
+10617,United Kingdom,287.3,2,340.08,1,1,1,111,Lost Customers
+10618,United Kingdom,46.5,6,975.41,3,3,3,333,Loyal Customers
+10619,United Kingdom,103.5,4,1519.01,2,2,3,223,About to Sleep
+10620,Spain,10.7,4,1304.49,4,2,3,423,Potential Loyalists
+10621,United Kingdom,17.2,6,1717.81,4,3,3,433,Loyal Customers
+10622,United Kingdom,45.4,9,3209.42,3,4,4,344,Loyal Customers
+10623,United Kingdom,41.4,10,2346.18,3,4,4,344,Loyal Customers
+10624,United Kingdom,3.5,4,704.15,5,2,2,522,Potential Loyalists
+10625,France,62.3,10,2422.86,3,4,4,344,Loyal Customers
+10626,United Kingdom,10.3,52,19718.23,4,5,5,455,Champions
+10627,United Kingdom,3.7,28,10040.57,5,5,5,555,Champions
+10628,United Kingdom,18.3,20,7350.67,4,5,5,455,Champions
+10629,United Kingdom,97.4,2,779.23,2,1,2,212,About to Sleep
+10630,United Kingdom,17.2,9,2397.21,4,4,4,444,Champions
+10631,United Kingdom,4.2,68,18454.59,5,5,5,555,Champions
+10633,United Kingdom,68.6,13,3925.5,2,4,4,244,Can't Lose Them / At Risk
+10634,United Kingdom,4.3,16,5635.17,5,5,5,555,Champions
+10635,United Kingdom,73.6,5,2114.82,2,3,4,234,At Risk
+10636,United Kingdom,33.2,4,795.97,3,2,2,322,Potential Loyalists
+10637,United Kingdom,30.3,5,654.3,3,3,2,332,Loyal Customers
+10640,United Kingdom,100.5,3,1044.9,2,2,3,223,About to Sleep
+10641,United Kingdom,38.3,7,1041.02,3,3,3,333,Loyal Customers
+10642,Germany,218.5,3,1535.63,1,2,3,123,Lost Customers
+10643,United Kingdom,115.6,2,308.19,2,1,1,211,About to Sleep
+10644,United Kingdom,154.2,6,1027.11,1,3,3,133,At Risk
+10645,United Kingdom,2.5,73,25324.24,5,5,5,555,Champions
+10646,United Kingdom,37.4,2,2743.0,3,1,4,314,Promising
+10647,United Kingdom,14.4,17,9691.27,4,5,5,455,Champions
+10648,United Kingdom,8.2,4,1814.28,5,2,3,523,Potential Loyalists
+10649,United Kingdom,3.2,6,4000.38,5,3,4,534,Loyal Customers
+10650,United Kingdom,6.6,11,4652.49,5,4,4,544,Champions
+10651,Netherlands,34.4,3,385.29,3,2,1,321,Potential Loyalists
+10652,United Kingdom,162.7,2,1151.47,1,1,3,113,Lost Customers
+10653,United Kingdom,1.4,70,17153.61,5,5,5,555,Champions
+10655,Australia,226.3,3,685.11,1,2,2,122,Lost Customers
+10656,United Kingdom,153.4,5,1229.48,1,3,3,133,At Risk
+10657,United Kingdom,241.6,6,1578.2,1,3,3,133,At Risk
+10658,Spain,133.6,2,634.29,1,1,2,112,Lost Customers
+10659,United Kingdom,4.2,27,8021.31,5,5,5,555,Champions
+10660,Belgium,106.3,1,101.2,2,1,1,211,About to Sleep
+10661,United Kingdom,186.6,2,319.12,1,1,1,111,Lost Customers
+10662,United Kingdom,98.6,2,8078.79,2,1,5,215,About to Sleep
+10663,United Kingdom,27.2,23,15707.21,4,5,5,455,Champions
+10664,United Kingdom,37.3,7,910.86,3,3,2,332,Loyal Customers
+10665,United Kingdom,58.4,3,1244.62,3,2,3,323,Potential Loyalists
+10666,France,84.3,2,504.03,2,1,1,211,About to Sleep
+10667,United Kingdom,8.4,5,894.31,5,3,2,532,Loyal Customers
+10668,United Kingdom,62.3,5,1055.48,3,3,3,333,Loyal Customers
+10669,United Kingdom,3.4,77,25219.3,5,5,5,555,Champions
+10670,United Kingdom,13.5,21,3295.6,4,5,4,454,Champions
+10671,United Kingdom,159.3,5,1247.09,1,3,3,133,At Risk
+10672,United Kingdom,22.6,5,2283.61,4,3,4,434,Loyal Customers
+10673,United Kingdom,159.4,1,7.4,1,1,1,111,Lost Customers
+10674,United Kingdom,251.5,2,682.31,1,1,2,112,Lost Customers
+10675,Netherlands,20.6,7,2508.52,4,3,4,434,Loyal Customers
+10676,United Kingdom,54.4,5,899.5,3,3,2,332,Loyal Customers
+10677,United Kingdom,117.4,5,815.7,2,3,2,232,At Risk
+10678,United Kingdom,68.3,4,677.25,2,2,2,222,About to Sleep
+10679,United Kingdom,300.4,1,158.3,1,1,1,111,Lost Customers
+10680,United Kingdom,51.6,8,6361.62,3,4,5,345,Loyal Customers
+10681,United Kingdom,32.2,7,3957.83,3,3,4,334,Loyal Customers
+10682,EIRE,6.2,7,1112.81,5,3,3,533,Loyal Customers
+10683,United Kingdom,8.6,23,5596.1,5,5,5,555,Champions
+10684,United Kingdom,30.2,7,1107.2,3,3,3,333,Loyal Customers
+10685,United Kingdom,229.2,3,1024.68,1,2,3,123,Lost Customers
+10686,United Kingdom,76.5,2,550.22,2,1,2,212,About to Sleep
+10687,Australia,107.2,4,1366.29,2,2,3,223,About to Sleep
+10688,Belgium,106.4,2,244.11,2,1,1,211,About to Sleep
+10689,United Kingdom,38.4,6,1314.09,3,3,3,333,Loyal Customers
+10690,United Kingdom,93.4,4,841.75,2,2,2,222,About to Sleep
+10691,United Kingdom,177.3,3,645.25,1,2,2,122,Lost Customers
+10692,United Kingdom,262.6,1,629.1,1,1,2,112,Lost Customers
+10693,Germany,67.4,3,1566.58,2,2,3,223,About to Sleep
+10694,United Kingdom,63.2,2,581.35,3,1,2,312,Promising
+10695,Netherlands,100.4,6,2128.16,2,3,4,234,At Risk
+10696,Germany,75.3,7,1833.47,2,3,3,233,At Risk
+10697,United Kingdom,11.3,0,-264.72,4,1,1,411,New Customers
+10698,United Kingdom,37.2,29,7721.1,3,5,5,355,Loyal Customers
+10699,United Kingdom,324.6,1,175.06,1,1,1,111,Lost Customers
+10700,United Kingdom,2.5,3,9208.12,5,2,5,525,Potential Loyalists
+10701,Spain,102.3,6,1371.93,2,3,3,233,At Risk
+10702,United Kingdom,11.5,2,963.99,4,1,2,412,New Customers
+10703,United Kingdom,37.3,2,303.0,3,1,1,311,Promising
+10704,Belgium,173.3,5,736.59,1,3,2,132,At Risk
+10705,United Kingdom,302.5,1,685.02,1,1,2,112,Lost Customers
+10706,United Kingdom,69.5,10,2517.74,2,4,4,244,Can't Lose Them / At Risk
+10707,United Kingdom,20.6,32,6058.04,4,5,5,455,Champions
+10708,United Kingdom,7.6,19,7086.43,5,5,5,555,Champions
+10709,United Kingdom,284.4,1,344.11,1,1,1,111,Lost Customers
+10710,United Kingdom,94.5,3,480.49,2,2,1,221,About to Sleep
+10711,Germany,9.6,22,6515.33,4,5,5,455,Champions
+10712,France,13.6,78,26882.12,4,5,5,455,Champions
+10713,United Kingdom,124.3,3,610.95,2,2,2,222,About to Sleep
+10714,France,269.3,1,494.54,1,1,1,111,Lost Customers
+10715,United Kingdom,298.4,1,63.0,1,1,1,111,Lost Customers
+10717,France,44.5,2,175.74,3,1,1,311,Promising
+10718,United Kingdom,111.4,7,1627.7,2,3,3,233,At Risk
+10719,Belgium,4.6,74,26093.92,5,5,5,555,Champions
+10720,United Kingdom,334.6,2,1184.01,1,1,3,113,Lost Customers
+10721,France,73.5,1,118.7,2,1,1,211,About to Sleep
+10722,United Kingdom,136.3,3,105.31,1,2,1,121,Lost Customers
+10723,United Kingdom,21.5,7,1841.29,4,3,3,433,Loyal Customers
+10724,United Kingdom,38.5,2,3145.88,3,1,4,314,Promising
+10725,United Kingdom,28.4,8,2406.74,3,4,4,344,Loyal Customers
+10726,United Kingdom,93.6,6,1042.55,2,3,3,233,At Risk
+10727,United Kingdom,29.4,6,1230.29,3,3,3,333,Loyal Customers
+10728,United Kingdom,5.5,85,26489.11,5,5,5,555,Champions
+10729,United Kingdom,56.2,3,593.32,3,2,2,322,Potential Loyalists
+10730,United Kingdom,222.6,1,-52.39,1,1,1,111,Lost Customers
+10731,United Kingdom,13.3,3,850.17,4,2,2,422,Potential Loyalists
+10732,United Kingdom,18.5,20,6928.91,4,5,5,455,Champions
+10733,United Kingdom,53.4,2,595.09,3,1,2,312,Promising
+10734,United Kingdom,248.4,1,242.24,1,1,1,111,Lost Customers
+10735,United Kingdom,59.4,1,242.28,3,1,1,311,Promising
+10736,United Kingdom,135.4,3,798.28,1,2,2,122,Lost Customers
+10737,United Kingdom,95.3,9,1940.14,2,4,3,243,Can't Lose Them / At Risk
+10738,United Kingdom,93.6,1,509.6,2,1,2,212,About to Sleep
+10739,United Kingdom,46.4,7,3356.08,3,3,4,334,Loyal Customers
+10742,United Kingdom,79.4,4,1034.63,2,2,3,223,About to Sleep
+10743,United Kingdom,1.3,69,25250.95,5,5,5,555,Champions
+10744,United Kingdom,292.6,1,106.03,1,1,1,111,Lost Customers
+10745,Netherlands,29.5,3,574.82,3,2,2,322,Potential Loyalists
+10746,United Kingdom,106.6,5,1069.49,2,3,3,233,At Risk
+10747,United Kingdom,9.2,3,1093.24,4,2,3,423,Potential Loyalists
+10748,United Kingdom,201.6,2,3037.2,1,1,4,114,Lost Customers
+10749,Germany,166.6,3,857.44,1,2,2,122,Lost Customers
+10750,United Kingdom,9.5,4,540.61,4,2,2,422,Potential Loyalists
+10751,United Kingdom,207.3,1,-528.28,1,1,1,111,Lost Customers
+10752,United Kingdom,22.5,9,2447.86,4,4,4,444,Champions
+10753,Germany,6.3,55,13722.78,5,5,5,555,Champions
+10754,United Kingdom,33.2,33,11014.42,3,5,5,355,Loyal Customers
+10755,United Kingdom,211.5,1,24.99,1,1,1,111,Lost Customers
+10756,United Kingdom,10.5,77,27694.74,4,5,5,455,Champions
+10757,United Kingdom,66.4,4,535.99,2,2,2,222,About to Sleep
+10758,United Kingdom,39.3,10,2474.5,3,4,4,344,Loyal Customers
+10759,United Kingdom,10.4,25,6303.77,4,5,5,455,Champions
+10760,United Kingdom,9.3,9,2191.16,4,4,4,444,Champions
+10761,United Kingdom,22.2,8,2417.66,4,4,4,444,Champions
+10762,United Kingdom,6.5,19,4232.04,5,5,4,554,Champions
+10763,United Kingdom,11.3,9,2713.66,4,4,4,444,Champions
+10764,United Kingdom,102.6,1,341.0,2,1,1,211,About to Sleep
+10765,United Kingdom,9.2,8,1903.5,4,4,3,443,Champions
+10766,United Kingdom,8.2,27,8121.04,5,5,5,555,Champions
+10767,Germany,16.4,10,4147.32,4,4,4,444,Champions
+10768,United Kingdom,16.5,6,943.82,4,3,2,432,Loyal Customers
+10769,United Kingdom,38.4,2,1016.32,3,1,3,313,Promising
+10770,United Kingdom,25.6,11,2935.8,4,4,4,444,Champions
+10771,United Kingdom,5.7,14,4715.98,5,4,4,544,Champions
+10772,United Kingdom,115.4,2,416.3,2,1,1,211,About to Sleep
+10774,Germany,3.5,78,29643.74,5,5,5,555,Champions
+10775,Spain,55.2,3,508.13,3,2,2,322,Potential Loyalists
+10776,EIRE,3.5,68,21813.96,5,5,5,555,Champions
+10777,United Kingdom,139.5,3,371.29,1,2,1,121,Lost Customers
+10778,United Kingdom,271.3,1,30.1,1,1,1,111,Lost Customers
+10779,United Kingdom,3.5,2,1025.02,5,1,3,513,New Customers
+10780,United Kingdom,10.5,8,3082.75,4,4,4,444,Champions
+10781,United Kingdom,24.5,4,1317.62,4,2,3,423,Potential Loyalists
+10782,United Kingdom,11.2,27,6156.23,4,5,5,455,Champions
+10784,EIRE,115.5,4,508.5,2,2,2,222,About to Sleep
+10785,United Kingdom,103.6,3,365.72,2,2,1,221,About to Sleep
+10786,United Kingdom,77.4,4,972.26,2,2,3,223,About to Sleep
+10787,United Kingdom,80.6,7,3916.12,2,3,4,234,At Risk
+10788,United Kingdom,30.4,10,1384.92,3,4,3,343,Loyal Customers
+10789,EIRE,17.5,22,6895.89,4,5,5,455,Champions
+10790,United Kingdom,87.4,1,-424.09,2,1,1,211,About to Sleep
+10791,Belgium,200.3,2,56.29,1,1,1,111,Lost Customers
+10792,United Kingdom,7.2,9,7979.76,5,4,5,545,Champions
+10793,United Kingdom,77.5,3,896.58,2,2,2,222,About to Sleep
+10794,United Kingdom,18.3,12,5207.1,4,4,4,444,Champions
+10795,United Kingdom,31.7,10,1623.08,3,4,3,343,Loyal Customers
+10796,United Kingdom,13.2,6,1286.87,4,3,3,433,Loyal Customers
+10797,Belgium,165.6,3,1370.19,1,2,3,123,Lost Customers
+10798,United Kingdom,63.6,2,837.21,2,1,2,212,About to Sleep
+10799,United Kingdom,10.5,25,6022.7,4,5,5,455,Champions

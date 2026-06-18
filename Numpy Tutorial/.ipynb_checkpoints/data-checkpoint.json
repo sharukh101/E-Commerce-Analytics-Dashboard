@@ -1,0 +1,8 @@
+[
+ {"name": "charlie", "rating":"5", "feedback": "great product","age": "25"},
+ {"name": "bob", "rating": "four", "feedback": "best", "age": "30"},
+ {"name": "alice", "rating": "4.5", "feedback": "nice product","age": "40"},
+ {"name": "diana", "rating": "3.5", "feedback": "best choice", "age": "28"},
+ {"name": "eve", "rating": "3.9", "feedback": "gorgious", "age": "20"},
+ {"name": "charlie", "rating": "two", "feedback": "bad experience"}
+]
